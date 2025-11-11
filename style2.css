@@ -1,0 +1,52 @@
+*{margin: 0; padding: 0;}
+
+body{
+    background-color: darkorchid;
+    
+}
+
+main{
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(12,1fr);
+    grid-template-rows: auto;
+    gap: 1rem;
+}
+
+.box{
+    background-color: grey;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+}
+
+#b1{
+    grid-column: 1/3;
+    grid-row: 1/3;
+}
+
+#b2{
+    grid-row: 1/3;
+    grid-column: 3/5;
+}
+
+#b3{
+    grid-column: 5/13;
+    grid-row: 1/3;
+}
+
+#b4{
+    grid-row: 3/5;
+    grid-column: 1/13;
+}
+
+#b5{
+    grid-column: 1/6;
+    grid-row: 3/5;
+}
+
+#b6{
+    grid-column: 6/13;
+    grid-row: 5/9;
+}
